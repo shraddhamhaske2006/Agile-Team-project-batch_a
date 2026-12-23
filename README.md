@@ -5,6 +5,7 @@
 
 mini project for agile practical
 
+
 ## Team Member
 
 shraddha Ashok Mhaske
@@ -13,6 +14,7 @@ Disha Sunil Thange
 
 Priti Dattatray Ugale
 
+
 ## Tool used
 
 Github
@@ -20,6 +22,7 @@ Github
 Agile Board
 
 Markdown
+
 
 ## Branching strategy
 
